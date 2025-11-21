@@ -18,7 +18,7 @@ export const destinations: Destination[] = [
     description:
       "João Pessoa é conhecida por suas praias urbanas bonitas, o pôr do sol na Praia do Jacaré ao som de bolero de Ravel e um clima mais tranquilo em relação a outras capitais do Nordeste.",
     imageUrl:
-      "https://images.pexels.com/photos/4606722/pexels-photo-4606722.jpeg",
+      "https://images.pexels.com/photos/1005417/pexels-photo-1005417.jpeg",
     tags: ["Praia", "Nordeste", "Brasil"],
   },
   {
@@ -30,7 +30,7 @@ export const destinations: Destination[] = [
     description:
       "Gramado é um destino muito procurado na Serra Gaúcha, com eventos como o Natal Luz, restaurantes aconchegantes e um clima que lembra cidades europeias.",
     imageUrl:
-      "https://images.pexels.com/photos/1005417/pexels-photo-1005417.jpeg",
+      "https://images.pexels.com/photos/22809319/pexels-photo-22809319.jpeg",
     tags: ["Serra", "Inverno", "Brasil"],
   },
   {
@@ -41,7 +41,7 @@ export const destinations: Destination[] = [
     description:
       "Buenos Aires mistura tradição e modernidade, com bairros como San Telmo, Palermo e Recoleta, além de muita cultura, gastronomia e vida noturna.",
     imageUrl:
-      "https://images.pexels.com/photos/208745/pexels-photo-208745.jpeg",
+      "https://images.pexels.com/photos/2438323/pexels-photo-2438323.jpeg",
     tags: ["Cidade", "Internacional", "Cultura"],
   },
 ];
