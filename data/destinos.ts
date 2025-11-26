@@ -1,53 +1,57 @@
-// data/destinos.ts
-export interface Destination {
+export type Destination = {
   slug: string;
   name: string;
   country: string;
-  shortDescription: string;
   description: string;
   imageUrl: string;
   tags: string[];
-}
+};
 
 export const destinations: Destination[] = [
   {
     slug: "joao-pessoa-pb",
     name: "João Pessoa",
     country: "Brasil",
-    shortDescription: "Praias calmas, pôr do sol famoso e clima gostoso o ano todo.",
     description:
-      "João Pessoa é conhecida por suas praias urbanas bonitas, o pôr do sol na Praia do Jacaré ao som de bolero de Ravel e um clima mais tranquilo em relação a outras capitais do Nordeste.",
+      "João Pessoa é uma cidade litorânea no estado da Paraíba, conhecida por suas praias tranquilas, o pôr do sol na Praia do Jacaré e o charme histórico do centro antigo.",
     imageUrl:
-      "https://images.pexels.com/photos/1005417/pexels-photo-1005417.jpeg",
-    tags: ["Praia", "Nordeste", "Brasil"],
+      "https://images.pexels.com/photos/4606722/pexels-photo-4606722.jpeg",
+    tags: ["praia", "história", "Nordeste"],
   },
   {
     slug: "gramado-rs",
     name: "Gramado",
     country: "Brasil",
-    shortDescription:
-      "Clima de serra, arquitetura europeia e atrações o ano todo.",
     description:
-      "Gramado é um destino muito procurado na Serra Gaúcha, com eventos como o Natal Luz, restaurantes aconchegantes e um clima que lembra cidades europeias.",
+      "Gramado é um destino na Serra Gaúcha famoso pelo clima europeu, arquitetura charmosa, eventos sazonais como o Natal Luz e sua rica gastronomia.",
     imageUrl:
-      "https://images.pexels.com/photos/22809319/pexels-photo-22809319.jpeg",
-    tags: ["Serra", "Inverno", "Brasil"],
+      "https://images.pexels.com/photos/1005417/pexels-photo-1005417.jpeg",
+    tags: ["serra", "frio", "gastronomia"],
   },
   {
     slug: "buenos-aires-ar",
     name: "Buenos Aires",
     country: "Argentina",
-    shortDescription: "Cafés, tango, arquitetura clássica e vida urbana intensa.",
     description:
-      "Buenos Aires mistura tradição e modernidade, com bairros como San Telmo, Palermo e Recoleta, além de muita cultura, gastronomia e vida noturna.",
+      "Buenos Aires é a capital da Argentina, marcada por sua arquitetura imponente, bairros tradicionais como San Telmo e La Boca, e uma forte cultura de tango.",
     imageUrl:
-      "https://images.pexels.com/photos/2438323/pexels-photo-2438323.jpeg",
-    tags: ["Cidade", "Internacional", "Cultura"],
+      "https://images.pexels.com/photos/1462935/pexels-photo-1462935.jpeg",
+    tags: ["cultura", "tango", "cidade grande"],
+  },
+  {
+    slug: "lisboa-pt",
+    name: "Lisboa",
+    country: "Portugal",
+    description:
+      "Lisboa é a capital de Portugal, com miradouros incríveis, bairros históricos como Alfama e Belém, e uma combinação de tradição e modernidade.",
+    imageUrl:
+      "https://images.pexels.com/photos/1534560/pexels-photo-1534560.jpeg",
+    tags: ["história", "Europa", "mirantes"],
   },
 ];
 
-export const featuredDestinations = destinations.slice(0, 3);
-
 export function getDestinationBySlug(slug: string): Destination | undefined {
-  return destinations.find((dest) => dest.slug === slug);
+  return destinations.find((destination) => destination.slug === slug);
 }
+
+export const featuredDestinations = destinations.slice(0, 3);

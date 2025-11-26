@@ -1,16 +1,16 @@
-// components/DestinationGrid.tsx
-import type { Destination } from "../data/destinos";
+import type { Destination } from "@/data/destinos";
 import DestinationCard from "./DestinationCard";
+import styles from "./DestinationGrid.module.css";
 
-interface DestinationGridProps {
+type DestinationGridProps = {
   destinations: Destination[];
-}
+};
 
 export default function DestinationGrid({ destinations }: DestinationGridProps) {
   return (
-    <div className="destinations-grid">
-      {destinations.map((dest) => (
-        <DestinationCard key={dest.slug} destination={dest} />
+    <div className={styles.grid}>
+      {destinations.map((destination) => (
+        <DestinationCard key={destination.slug} destination={destination} />
       ))}
     </div>
   );

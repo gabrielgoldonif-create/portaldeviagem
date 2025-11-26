@@ -1,34 +1,36 @@
-// components/DestinationCard.tsx
 import Link from "next/link";
-import type { Destination } from "../data/destinos";
+import type { Destination } from "@/data/destinos";
+import styles from "./DestinationCard.module.css";
 
-interface DestinationCardProps {
+type DestinationCardProps = {
   destination: Destination;
-}
+};
 
 export default function DestinationCard({ destination }: DestinationCardProps) {
   return (
-    <article className="destination-card">
+    <article className={styles.card}>
       <div
-        className="destination-card__image"
+        className={styles.cardImage}
         style={{ backgroundImage: `url(${destination.imageUrl})` }}
       />
-      <div className="destination-card__body">
-        <h3 className="destination-card__title">{destination.name}</h3>
-        <p className="destination-card__subtitle">{destination.country}</p>
-        <p>{destination.shortDescription}</p>
-        <div className="destination-card__tags">
+      <div className={styles.cardBody}>
+        <h3 className={styles.cardTitle}>{destination.name}</h3>
+        <p className={styles.cardCountry}>{destination.country}</p>
+
+        <div className={styles.cardTags}>
           {destination.tags.map((tag) => (
-            <span key={tag} className="tag">
+            <span key={tag} className={styles.tag}>
               {tag}
             </span>
           ))}
         </div>
-        <p style={{ marginTop: 10 }}>
-          <Link href={`/destinos/${destination.slug}`} className="header__link">
-            Ver detalhes →
-          </Link>
-        </p>
+
+        <Link
+          href={`/destinos/${destination.slug}`}
+          className={styles.cardLink}
+        >
+          Ver detalhes →
+        </Link>
       </div>
     </article>
   );
